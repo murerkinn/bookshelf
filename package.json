@@ -31,7 +31,7 @@
     "packages/*"
   ],
   "overrides": {
-    "@xmldom/xmldom": "^0.8.15",
+    "@xmldom/xmldom": "^0.9.12",
     "@opennextjs/cloudflare": {
       "glob": "^14.0.6"
     }

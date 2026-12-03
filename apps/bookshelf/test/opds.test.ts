@@ -103,7 +103,7 @@ function get(
 async function parse(response: Response) {
   const problems: string[] = [];
   const document = new DOMParser({
-    errorHandler: (level, message) => problems.push(`${level}: ${message}`),
+    onError: (level, message) => problems.push(`${level}: ${message}`),
   }).parseFromString(await response.text(), "text/xml");
 
   assert.deepEqual(problems, [], "the feed should parse without complaint");
