@@ -1,7 +1,7 @@
 # The OPDS catalog
 
 Your library, in the format e-readers browse. Point KOReader on a Kobo — or
-Thorium, Calibre, Panels, Moon+ Reader or Aldiko — at your shelf and it can
+Thorium, Calibre, Panels, Moon+ Reader, Lector or Aldiko — at your shelf and it can
 search and download from it directly.
 
 ```
@@ -20,7 +20,7 @@ to see your feed with covers.
 
 **Calibre** — *Get books* → *Search* → add a store by OPDS URL.
 
-**Panels**, **Moon+ Reader**, **Aldiko**, **Chunky** — each has an "add OPDS
+**Panels**, **Moon+ Reader**, **Lector**, **Aldiko**, **Chunky** — each has an "add OPDS
 catalog" field in its settings.
 
 ## What you can browse
