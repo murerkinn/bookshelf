@@ -68,7 +68,7 @@
   },
   "devDependencies": {
     "@bookshelf/fixtures": "*",
-    "@types/node": "^24",
-    "typescript": "^7.0.2"
+    "@types/node": "^24.19.5",
+    "typescript": "^7.1.2"
   }
 }
